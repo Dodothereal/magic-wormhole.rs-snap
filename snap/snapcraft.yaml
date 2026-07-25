@@ -1,7 +1,7 @@
 name: rusty-wormhole
 summary: wormhole reimplemented in rust
 description: |
-  Workhome reimplemented in Rust
+  Wormhole reimplemented in Rust.
   Rust implementation might be missing some of the features
   supported by the Python version, while supporting some new
   features. See client help.
